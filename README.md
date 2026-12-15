@@ -1,37 +1,43 @@
-# Hi, I'm Jivitesh
+# Jivitesh Naragam
 
-**Software Engineer | Former SDE Intern at ADP | Backend and AI Engineering**
+**Software Engineer | Backend Systems | AI Engineering | Cloud Infrastructure**
 
-I build reliable backend systems, AI-powered products, and cloud-native applications using Java, Go, Spring Boot, React, and modern AI APIs.
+I design and build backend systems, developer tools, and AI-powered applications. My work focuses on building reliable services, integrating intelligent capabilities into software, and engineering practical solutions to real-world problems.
 
-## About Me
+### Engineering Focus
 
-- Former Software Development Engineer Intern at **ADP**
-- Graduated from **KL University** with a B.Tech in Computer Science and Engineering
-- CGPA: **9.3/10**
-- AWS Certified Cloud Practitioner (CLF-C02)
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- NPTEL Cloud Computing Silver Medal — Top 2%
-- Solved **330+ DSA problems**
+- **Backend Engineering:** Java, Spring Boot, Go, Python, REST APIs, distributed systems.
+- **AI Engineering:** LLM integration, AI agents, RAG, tool calling, and model APIs.
+- **Cloud & Infrastructure:** AWS, Azure, Docker, CI/CD, cloud-native architectures.
+- **Full Stack Development:** React, Next.js, database design, and application architecture.
 
-## Tech Stack
+### Experience
 
-- **Languages:** Java, Python, Go, JavaScript, SQL
-- **Backend:** Spring Boot, FastAPI, Flask, Django, REST APIs
-- **AI Engineering:** LLM integration, Cohere, Groq, NVIDIA NIM
-- **Cloud and DevOps:** AWS, Azure, Docker, GitHub Actions, CI/CD
-- **Databases:** MySQL, PostgreSQL, SQLite
-- **Frontend:** React, Next.js, HTML, CSS
+**Software Development Engineer Intern — ADP**
 
-## Featured Projects
+Worked on AI-assisted validation configuration, integrating LLM capabilities into an internal validation workflow.
 
-- [GradTrack](https://github.com/jiviteshh/GradTrack) — Chrome extension that organizes KL University course, credit, and graduation-requirement data locally.
-- [QuestIDE](https://github.com/jiviteshh/QuestIDE) — AI-native coding workspace for generating, executing, and debugging coding environments.
-- [CineMatchAI](https://github.com/jiviteshh/CineMatch_AI) — AI-powered movie recommendation engine built with Flask and machine-learning similarity models.
-- [Secure Digital Locker](https://github.com/jiviteshh/Secure_Digital_Locker_For_Employee_Documents) — Role-based document management platform with JWT authentication and AWS S3 storage.
-- [PromptPress](https://github.com/jiviteshh/Prompt_Press) — AI news aggregation, summarization, and automated email delivery platform.
+- Developed backend validation services using Go.
+- Integrated Claude-powered AI capabilities into configuration workflows.
+- Worked with REST APIs and low-code application interfaces.
 
-## Connect
+### Selected Projects
 
-- [LinkedIn](https://www.linkedin.com/in/naragam-jivitesh-71a4b8313)
-- [Email](mailto:2300033701cseh2@gmail.com)
+**[GradTrack](https://github.com/jiviteshh/GradTrack)**  
+A browser extension that transforms university ERP data into a structured academic and graduation-requirement tracker, with local processing and Excel export.
+
+**[QuestIDE](https://github.com/jiviteshh/QuestIDE)**  
+An AI-native coding workspace combining code execution, contextual debugging, and LLM-powered development assistance.
+
+**[CineMatchAI](https://github.com/jiviteshh/CineMatch_AI)**  
+A content-based movie recommendation engine using machine-learning similarity techniques.
+
+**[Secure Digital Locker](https://github.com/jiviteshh/Secure_Digital_Locker_For_Employee_Documents)**  
+A secure document management platform featuring role-based access control, JWT authentication, and AWS S3 integration.
+
+**[PromptPress](https://github.com/jiviteshh/Prompt_Press)**  
+An AI-powered news platform for content aggregation, automated summarization, and email delivery.
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/naragam-jivitesh-71a4b8313) · [Email](mailto:2300033701cseh2@gmail.com)
